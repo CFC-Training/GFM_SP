@@ -1,0 +1,27 @@
+{
+  "version": "3.97.34031.0",
+  "course_id": "5usIUaA0K0A_course_id",
+  "title": "contrato o subvención dragndrop",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Escena sin título"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5qbxYYJuCIb",
+      "title": "Arrastrar y soltar",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 611
+  },
+  "stage": {
+    "width": 960,
+    "height": 540
+  }
+}
